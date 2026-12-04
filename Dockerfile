@@ -1,6 +1,6 @@
 FROM php:8.3-cli
 WORKDIR /app
-COPY kiem_lai_cung_denius.php index.php
+COPY index.php index.php
 ENV BCR_DATA_DIR=/data
 RUN mkdir -p /data
 EXPOSE 10000
